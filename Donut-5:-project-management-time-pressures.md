@@ -1,7 +1,8 @@
 **Title:** ??  
 
 **Statement of Problem:**  Project management believes timeline pressure and commitments on feature content does not allow for developers to spend the time needed to develop shareable code and provide support.
-Context: Customer deadlines (and committed feature content) do not change.  
+
+Context: Customer deadlines (and committed feature content) do not change. InnerSource has already been tried on separate internal tooling projects.  
 
 **Forces:**
 - Project management is concerned that we will miss the committed dates if its developers spend time working on other projects or on documentation so that their code is modular or are spending time supporting shared code.
@@ -9,8 +10,13 @@ Context: Customer deadlines (and committed feature content) do not change.
 - Inner sourcing can generate new, innovative features and could save time: benefitting the project manager. 
 - Time in testing could also be saved by using more robust software (shared code is more likely to be more robust).
 - Adopting InnerSource initially will slow you down.
+- Test Driven Development could mitigate some of the above forces
 
-**Resolution:**  ??  
+
+**Resolution:**  ?? 
+Known pattern: temporary fork, merging changes back later
+Known anti-pattern: undocumented temporary fork, no communication
+
 
 **Resulting Context:** Time is allotted in the schedule to allow for inner sourcing.  
 
